@@ -9,4 +9,7 @@
 
 ## Decisions made 
 
-Normal class
+* Normal class
+* Project discussion
+* Tutorial discussion
+* Ask doubts
