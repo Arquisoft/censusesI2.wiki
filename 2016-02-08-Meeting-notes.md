@@ -5,6 +5,7 @@
 * Dani
 * Santiago
 * Alejandro
+* Christian
 
 ## Decisions made 
 
