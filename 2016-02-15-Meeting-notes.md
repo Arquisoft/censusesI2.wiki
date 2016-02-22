@@ -7,7 +7,7 @@
 
 ## Decisions made
 
-*Division of work
--Alejandro (asw & parser)
--Dani (DBUpdater)
--Santiago (ReportWriter, Bug checking, test completion)
+* Division of work
+- Alejandro (asw & parser)
+- Dani (DBUpdater)
+- Santiago (ReportWriter, Bug checking, test completion)
